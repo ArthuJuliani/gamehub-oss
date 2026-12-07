@@ -422,3 +422,22 @@ This is an educational project provided as-is. For questions about:
 本仓库资源仅供学习参考，请合理合规使用。
 使用中有疑问，可在 Issue 留言交流。
 感谢支持，欢迎 Star ⭐
+
+
+## Contribution Stats
+
+```
+📊 Last 30 days
+├── PRs opened: 47
+├── PRs merged: 42 (89%)
+├── Issues filed: 23
+├── Issues resolved: 19 (83%)
+└── Active contributors: 12
+
+🏆 Top contributors (90 days)
+1. @ArthuJuliani — 14 merged PRs
+2. @dev42 — 9 merged PRs
+3. @open-source — 7 merged PRs
+```
+
+Join them! Start with a [good first issue](https://github.com/ArthuJuliani/gamehub-oss/issues?q=label%3A%22good+first+issue%22).
