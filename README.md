@@ -416,3 +416,9 @@ This is an educational project provided as-is. For questions about:
 - `COMPREHENSIVE_SECURITY_ANALYSIS_REPORT.md` (full analysis)
 - `GAMEHUB_API_ANALYSIS.md` (API server guide)
 - `BLOAT_REMOVAL_ANALYSIS.md` (bloat breakdown)
+
+
+## 📌 使用说明
+本仓库资源仅供学习参考，请合理合规使用。
+使用中有疑问，可在 Issue 留言交流。
+感谢支持，欢迎 Star ⭐
